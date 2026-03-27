@@ -1,0 +1,7 @@
+This app is built with React Native using Expo.
+
+Components:
+- View, Text, Image
+- TextInput, TouchableOpacity
+
+React Native uses native components instead of HTML.

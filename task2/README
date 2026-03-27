@@ -1,0 +1,6 @@
+This app demonstrates:
+- FlatList for lists
+- Navigation between screens
+- Mobile UI components
+
+React Native differs from web by using native components.
